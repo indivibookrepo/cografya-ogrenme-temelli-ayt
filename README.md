@@ -1,0 +1,1 @@
+# cografya-ogrenme-temelli-ayt
